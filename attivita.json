@@ -1,0 +1,95 @@
+
+{
+  "nome": "Studio Demo",
+  "benvenuto": "Buongiorno, sono l'assistente virtuale di Studio Demo (commercialisti e avvocati). Scelga un argomento o scriva la sua domanda.",
+  "non_capito": "Non ho trovato una risposta. Scelga un argomento qui sotto oppure chiami lo studio al 000 0000000.",
+  "faq": {
+    "orari": {
+      "titolo": "🕒 Orari",
+      "parole": [
+        "orari",
+        "orario",
+        "aperti",
+        "apertura",
+        "chiusura"
+      ],
+      "testo": "Lo studio riceve dal lunedì al venerdì, 9:00-13:00 e 14:30-18:30."
+    },
+    "dove": {
+      "titolo": "📍 Sede",
+      "parole": [
+        "dove",
+        "indirizzo",
+        "sede",
+        "parcheggio"
+      ],
+      "testo": "Via Esempio 1, Roma."
+    },
+    "servizi": {
+      "titolo": "💼 Servizi",
+      "parole": [
+        "servizi",
+        "occupate",
+        "consulenza",
+        "contabilità",
+        "contratti"
+      ],
+      "testo": "Contabilità e dichiarazioni fiscali, apertura partita IVA, contratti, recupero crediti, diritto civile e societario."
+    },
+    "appuntamento": {
+      "titolo": "📅 Appuntamento",
+      "parole": [
+        "appuntamento",
+        "prenotare",
+        "prenotazione",
+        "incontro"
+      ],
+      "testo": "Per fissare un appuntamento chiami il 000 0000000 (lun-ven, orario d'ufficio)."
+    },
+    "documenti": {
+      "titolo": "📄 Documenti",
+      "parole": [
+        "documenti",
+        "documento",
+        "730",
+        "dichiarazione",
+        "portare"
+      ],
+      "testo": "Per la dichiarazione dei redditi servono di norma: documento d'identità, codice fiscale, Certificazione Unica, spese detraibili e dati di eventuali immobili. Lo studio confermerà l'elenco per il suo caso. Non invii documenti in questa chat."
+    },
+    "partitaiva": {
+      "titolo": "🧾 Partita IVA",
+      "parole": [
+        "iva",
+        "partita",
+        "forfettario",
+        "aprire"
+      ],
+      "testo": "Lo studio segue l'apertura della partita IVA e la scelta del regime fiscale. È necessario un colloquio per valutare la sua situazione."
+    },
+    "costi": {
+      "titolo": "💶 Compensi",
+      "parole": [
+        "costo",
+        "costa",
+        "prezzo",
+        "preventivo",
+        "parcella",
+        "tariffe"
+      ],
+      "testo": "Il compenso dipende dall'incarico. Dopo il primo colloquio lo studio prepara un preventivo scritto."
+    },
+    "urgenze": {
+      "titolo": "⚠️ Urgenze",
+      "parole": [
+        "urgente",
+        "urgenza",
+        "cartella",
+        "multa",
+        "notifica",
+        "scadenza"
+      ],
+      "testo": "Se ha ricevuto una cartella, un atto o ha una scadenza vicina, chiami subito lo studio al 000 0000000: i termini possono essere brevi."
+    }
+  }
+}
